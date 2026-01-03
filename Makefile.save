@@ -1,0 +1,6 @@
+build:
+	forge build
+-include .env
+
+build:; forge build
+
